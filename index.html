@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>roulette</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="AnswerSection">
+    <div id="LLMBubble">Waiting...</div>
+
+<section class="QuestionSection">
+    <div id="response">
+        <label for="textbox"></label>
+        <input id="textbox" type="text" placeholder="What's cooking, good looking">
+    </div>
+
+    <div class="buttons">
+        <button onclick="sendPrompt()" id="submit">Let it cook!</button>
+        <button onclick="sendPrompt('Surprise me!')" id="surprise">Suprise me!</button>
+    </div>
+
+</section>
+</section>
+    <script src="LeMichelin.js"></script>
+</body>
+</html>

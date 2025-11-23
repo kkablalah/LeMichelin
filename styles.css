@@ -1,0 +1,70 @@
+body {
+    background-color: purple;
+    font-family: 'Segoe UI Emoji', Arial, sans-serif;
+}
+.AnswerSection {
+    background-color: #ffffff;
+    color: #222831;
+    padding: 32px;
+    border-radius: 14px;
+    box-shadow: 0 2px 20px rgba(34, 40, 49, 0.06);
+    max-width: 600px;
+    margin: 40px auto 24px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#LLMBubble {
+    padding: 18px 24px;
+    border-radius:12px;
+    background: darkorange;
+    color: white;
+    font-size: 1.16em;
+    margin-bottom: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+.QuestionSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    gap: 15px;
+}
+#response {
+    margin: 15px 0;
+    font-weight: 500;
+}
+#textbox {
+    padding: 10px 15px;
+    border-radius: 15px;
+    border: 2px solid darkorange;
+    color: darkorange;
+    font-size: 15px;
+    width: 230px;
+    margin-right: 8px;
+    box-sizing: border-box;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+button, #submit, #surprise {
+    background-color: darkorange;
+    color: white;
+    border: 1px solid darkorange;
+    padding: 5px 5px;
+    margin: 1px 30px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: grab;
+    font-size: 15px;
+    box-shadow: 0 2px 8px rgba(34, 40, 49, 0.06);
+    transition: background 0.18s;
+}
