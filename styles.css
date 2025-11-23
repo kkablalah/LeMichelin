@@ -1,5 +1,5 @@
 body {
-    background-color: purple;
+    background-color: midnightblue;
     font-family: 'Segoe UI Emoji', Arial, sans-serif;
 }
 .AnswerSection {
@@ -42,7 +42,7 @@ body {
     border: 2px solid darkorange;
     color: darkorange;
     font-size: 15px;
-    width: 230px;
+    width: 500px;
     margin-right: 8px;
     box-sizing: border-box;
 }
@@ -51,8 +51,8 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 12px;
-    margin-top: 12px;
+    gap: 25px;
+    margin-top: -20px;
 }
 
 button, #submit, #surprise {
@@ -60,7 +60,7 @@ button, #submit, #surprise {
     color: white;
     border: 1px solid darkorange;
     padding: 5px 5px;
-    margin: 1px 30px;
+    margin: 15px 30px;
     border-radius: 10px;
     font-weight: bold;
     cursor: grab;
